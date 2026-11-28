@@ -553,7 +553,9 @@ requirements.txt    show_cases.py    tests/
 ```markdown
 # register-lab
 
-ชุดเทสต์อัตโนมัติของระบบสมัครสมาชิก 21 เคส
+<<<<<<< HEAD
+ชุดเทสต์อัตโนมัติของระบบสมัครสมาชิก 21 เคส · แก้จากหน้าเว็บ
+>>>>>>> 8e5787f1cea829aa7bc6ea78a5e1c9dab26ba755
 
 ## ติดตั้ง
 
